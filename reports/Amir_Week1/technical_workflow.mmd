@@ -1,0 +1,32 @@
+%% گردش‌کار فنی پروژه Urban Cooling Inequality
+%% رنگ: آبی=رستر، سبز=برداری، نارنجی=شبکه، خاکستری=ترکیبی/خروجی
+flowchart TD
+  A["1. دریافت داده‌های عمومی<br/>Landsat/Sentinel-2 (رستر) · WorldPop (رستر)<br/>ACS/مرزها · پارک‌ها · مراکز خنک‌کننده (بردار) · OSM (شبکه)"]:::mixed
+  B["2. QA و یکسان‌سازی CRS<br/>ماسک ابر، scale factor، CRS متریک واحد، manifest"]:::mixed
+  C["3a. لایه گرما و پوشش گیاهی<br/>LST median فصلی، NDVI، نقاط داغ Gi*"]:::raster
+  D["3b. جمعیت و آسیب‌پذیری<br/>WorldPop → شبکه ۱۰۰ متری + join متغیرهای ACS"]:::raster
+  E["4. موجودی منابع خنک‌کننده<br/>پارک‌ها، مراکز خنک‌کننده، ایستگاه آب (تفکیک نوع)"]:::vector
+  F["5. دسترسی پیاده<br/>گراف OSM، زمان سفر ۵/۱۰/۱۵ دقیقه، 2SFCA"]:::network
+  G["6. شکاف نیاز–دسترسی<br/>Demand، Access، Gap، طبقه‌بندی چهارگانه"]:::mixed
+  H["7. تحلیل توضیحی<br/>RF/XGBoost + spatial CV + SHAP (اختیاری)"]:::table
+  I["8. بهینه‌سازی (مرحله بعد از MVP)<br/>Max-coverage با تعداد ثابت مداخله"]:::network
+  J["9. خروجی نهایی<br/>نقشه‌ها، جداول، Dataset (DOI) و Notebook اجرایی"]:::mixed
+
+  A --> B
+  B --> C
+  B --> D
+  B --> E
+  E --> F
+  C --> G
+  D --> G
+  F --> G
+  G --> H
+  G --> I
+  H --> J
+  I --> J
+
+  classDef raster fill:#cfe3ff,stroke:#2a5fb0,color:#111
+  classDef vector fill:#d6f0d2,stroke:#2f7d32,color:#111
+  classDef network fill:#ffe0b8,stroke:#c26a00,color:#111
+  classDef table fill:#eeeeee,stroke:#666,color:#111
+  classDef mixed fill:#f4e8ff,stroke:#7b4fb0,color:#111
