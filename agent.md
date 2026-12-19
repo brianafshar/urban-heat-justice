@@ -5,7 +5,7 @@ Urban Cooling Inequality (Phoenix case study) for the I-GUIDE Spatial AI Challen
 
 ## General rules
 - Before starting: run `git status` and `git diff`; check state against `handoff.md` and `tasks.md`.
-- Work on your own branch (`ali`, `darsa`, `nahal`), never directly on `main`. New work = new branch/commits on the owner's branch.
+- Work on your own branch (`Atena`, `dorsa`, `nahal`), never directly on `main`. New work = new branch/commits on the owner's branch.
 - Commit and push at every important milestone, in small pieces.
 - Keep `handoff.md` (current state, decisions, failed approaches) and `tasks.md` up to date as part of every milestone.
 - Claims about the challenge/platform need a source link; separate confirmed facts from unknowns. Do not guess.
