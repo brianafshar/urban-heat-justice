@@ -1,0 +1,9 @@
+# Phoenix case study configuration (placeholder values; to be confirmed after data audit)
+city: Phoenix
+state: AZ
+boundary: City of Phoenix (+ network buffer for out-of-boundary resources)
+season: [6, 7, 8]          # June-August
+reference_year: null        # set after data audit
+analysis_crs: null          # metric CRS, e.g. a UTM zone, set after audit
+grid_size_m: 100
+access_thresholds_min: [5, 10, 15]

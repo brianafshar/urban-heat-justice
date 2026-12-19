@@ -1,0 +1,16 @@
+# Template for transferring the workflow to another city
+city: null
+country: null
+boundary: null
+season: []
+reference_year: null
+analysis_crs: null
+grid_size_m: 100
+access_thresholds_min: [5, 10, 15]
+data_sources:
+  heat: Landsat Collection 2 Level-2 ST
+  vegetation: Sentinel-2 L2A
+  population: WorldPop
+  social: null
+  resources: null
+  walking_network: OpenStreetMap

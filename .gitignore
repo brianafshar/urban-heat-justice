@@ -1,0 +1,15 @@
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+!data/raw/MANIFEST.csv
+.env
+*.env
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+cache/
+.venv/
+*.tif
+*.gpkg
+*.parquet

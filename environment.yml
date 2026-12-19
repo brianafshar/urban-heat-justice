@@ -1,0 +1,15 @@
+name: urban-heat-justice
+channels:
+  - conda-forge
+dependencies:
+  - python
+  - geopandas
+  - rasterio
+  - networkx
+  - osmnx
+  - scikit-learn
+  - matplotlib
+  - esda
+  - libpysal
+  - jupyterlab
+# Versions to be pinned after testing in the I-GUIDE `geoai` kernel.

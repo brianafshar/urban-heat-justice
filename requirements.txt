@@ -1,0 +1,13 @@
+# Placeholder: versions will be pinned after testing in the I-GUIDE `geoai` kernel.
+geopandas
+shapely
+pandas
+numpy
+rasterio
+networkx
+osmnx
+scikit-learn
+matplotlib
+pyproj
+esda
+libpysal
